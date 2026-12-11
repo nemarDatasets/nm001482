@@ -1,0 +1,46 @@
+{
+  "Name": "An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yanan Chen",
+    "Huihui Niu",
+    "Na Ao",
+    "Jingwen Xu",
+    "Qiyue Ming",
+    "Xiyue Teng",
+    "Bo Yang",
+    "Ziyi Lian",
+    "Xiaowei Jiang",
+    "Yunkai Yang"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17605/osf.io/sm7yt",
+    "https://osf.io/sm7yt/",
+    "https://doi.org/10.1038/s41597-025-06233-9"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "18807f8159",
+      "CodeURL": "https://github.com/nemarDatasets/nm000780/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/sm7yt/",
+      "DOI": "10.17605/osf.io/sm7yt",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite \"An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch\" (https://osf.io/sm7yt/) and the associated study (https://doi.org/10.1038/s41597-025-06233-9).",
+  "EthicsApprovals": [
+    "This study adhered to the Declaration of Helsinki and received approval from the ethics committee of Henan University (20200702002)."
+  ],
+  "Funding": [
+    "This work was supported by the Humanities and Social Science Research Youth Project of the Ministry of Education (grant number: 22YJCZH021)."
+  ],
+  "Version": "1.0.0"
+}

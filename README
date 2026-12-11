@@ -1,0 +1,16 @@
+# An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch
+
+## Overview
+
+BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `94`-participant (`282` SNIRF runs, `103.2430` hours) social-touch fNIRS hyperscanning dataset from `https://osf.io/sm7yt/` (`doi:10.17605/osf.io/sm7yt`, `CC-BY-4.0`), accompanying *Scientific Data* (`https://doi.org/10.1038/s41597-025-06233-9`).
+
+
+## Citation
+
+- **Upstream source (`SourceDatasets`):** https://osf.io/sm7yt/
+- **Associated publication:** `https://doi.org/10.1038/s41597-025-06233-9`
+
+## Licence and ethics status (2026-12-06)
+
+- **Licence recorded for this deposit:** `CC-BY-4.0` (Distributed under CC-BY-4.0 matching OSF repository 10.17605/osf.io/sm7yt. See `LICENSE`).
+- **Ethics approvals recorded in `dataset_description.json`:** `"This study adhered to the Declaration of Helsinki and received approval from the ethics committee of Henan University (20200702002)."`.

@@ -1,0 +1,10 @@
+{
+  "TaskName": "socialtouch",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 40,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 7,
+  "RecordingDuration": 2008.19,
+  "RecordingType": "continuous",
+  "NIRSPlacementScheme": "montage based on the 10-20 system, with reference to Fpz, Oz, over prefrontal cortex (see README)"
+}
