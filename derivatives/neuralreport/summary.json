@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch",
+  "modality": "nirs",
+  "n_subjects": 94,
+  "n_recordings": 282,
+  "recording_hours": 103.242667
+}
