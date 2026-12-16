@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) hyperscanning recordings from 94 participants (282 SNIRF runs, about 103 hours) collected during social touch. It supports investigation of how social relationship modulates interpersonal neural synchrony. The data are provided in BIDS-NIRS format (SNIRF 1.1), converted from the public OSF release.",
+  "description": "An fNIRS hyperscanning dataset of 94 participants (282 SNIRF runs, about 103 hours of recording) examining how social relationship modulates interpersonal neural synchrony during social touch. The data are organized in BIDS-NIRS format (SNIRF 1.1), converted from the public OSF release that accompanies a Scientific Data publication.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -36,6 +36,9 @@
     },
     {
       "term": "social relationship"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -62,9 +65,8 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Ministry of Education of China",
-      "award_number": "22YJCZH021",
-      "award_title": "Humanities and Social Science Research Youth Project"
+      "funder_name": "Ministry of Education of China (Humanities and Social Science Research Youth Project)",
+      "award_number": "22YJCZH021"
     }
   ],
   "resource_type_general": "Dataset",
@@ -80,7 +82,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "d7158973486fdc7e318aad6ac8c74622a3ee19fe83982f373bb33520976e81b0"
+  "source_hash": "cb741eb0378601cde73c02c8af28d162b9f1abd032d6a6730aa03b252206b104"
 }
