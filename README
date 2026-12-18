@@ -14,3 +14,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `94`-
 
 - **Licence recorded for this deposit:** `CC-BY-4.0` (Distributed under CC-BY-4.0 matching OSF repository 10.17605/osf.io/sm7yt. See `LICENSE`).
 - **Ethics approvals recorded in `dataset_description.json`:** `"This study adhered to the Declaration of Helsinki and received approval from the ethics committee of Henan University (20200702002)."`.
+
+## Dyad Pairing
+
+Each participant label `sub-XXXX1` and `sub-XXXX2` corresponds to the two participants in numbered fNIRS source folder `XXXX` (encoded in `participants.tsv` column `dyad_id` as `dyad-XXXX`).

@@ -1,5 +1,6 @@
-1.0.1 2026-12-16
+1.0.1 2026-12-18
   - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
 
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+  - Added dyad_id column to participants.tsv and documented sub-XXXX1/sub-XXXX2 dyad pairing rule in README.

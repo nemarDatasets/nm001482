@@ -1,95 +1,95 @@
-participant_id
-sub-10031
-sub-10032
-sub-10041
-sub-10042
-sub-10051
-sub-10052
-sub-10061
-sub-10062
-sub-10071
-sub-10072
-sub-10081
-sub-10082
-sub-10091
-sub-10092
-sub-10101
-sub-10102
-sub-10111
-sub-10112
-sub-10121
-sub-10122
-sub-10131
-sub-10132
-sub-10141
-sub-10142
-sub-10151
-sub-10152
-sub-10161
-sub-10162
-sub-10171
-sub-10172
-sub-10181
-sub-10182
-sub-10191
-sub-10192
-sub-10201
-sub-10202
-sub-10211
-sub-10212
-sub-10221
-sub-10222
-sub-10231
-sub-10232
-sub-10241
-sub-10242
-sub-10251
-sub-10252
-sub-10261
-sub-10262
-sub-30041
-sub-30042
-sub-30051
-sub-30052
-sub-30061
-sub-30062
-sub-30071
-sub-30072
-sub-30081
-sub-30082
-sub-30091
-sub-30092
-sub-30101
-sub-30102
-sub-30111
-sub-30112
-sub-30121
-sub-30122
-sub-30131
-sub-30132
-sub-30141
-sub-30142
-sub-30151
-sub-30152
-sub-30161
-sub-30162
-sub-30171
-sub-30172
-sub-30181
-sub-30182
-sub-30191
-sub-30192
-sub-30201
-sub-30202
-sub-30211
-sub-30212
-sub-30221
-sub-30222
-sub-30231
-sub-30232
-sub-30241
-sub-30242
-sub-30251
-sub-30252
-sub-30261
-sub-30262
+participant_id	dyad_id
+sub-10031	dyad-1003
+sub-10032	dyad-1003
+sub-10041	dyad-1004
+sub-10042	dyad-1004
+sub-10051	dyad-1005
+sub-10052	dyad-1005
+sub-10061	dyad-1006
+sub-10062	dyad-1006
+sub-10071	dyad-1007
+sub-10072	dyad-1007
+sub-10081	dyad-1008
+sub-10082	dyad-1008
+sub-10091	dyad-1009
+sub-10092	dyad-1009
+sub-10101	dyad-1010
+sub-10102	dyad-1010
+sub-10111	dyad-1011
+sub-10112	dyad-1011
+sub-10121	dyad-1012
+sub-10122	dyad-1012
+sub-10131	dyad-1013
+sub-10132	dyad-1013
+sub-10141	dyad-1014
+sub-10142	dyad-1014
+sub-10151	dyad-1015
+sub-10152	dyad-1015
+sub-10161	dyad-1016
+sub-10162	dyad-1016
+sub-10171	dyad-1017
+sub-10172	dyad-1017
+sub-10181	dyad-1018
+sub-10182	dyad-1018
+sub-10191	dyad-1019
+sub-10192	dyad-1019
+sub-10201	dyad-1020
+sub-10202	dyad-1020
+sub-10211	dyad-1021
+sub-10212	dyad-1021
+sub-10221	dyad-1022
+sub-10222	dyad-1022
+sub-10231	dyad-1023
+sub-10232	dyad-1023
+sub-10241	dyad-1024
+sub-10242	dyad-1024
+sub-10251	dyad-1025
+sub-10252	dyad-1025
+sub-10261	dyad-1026
+sub-10262	dyad-1026
+sub-30041	dyad-3004
+sub-30042	dyad-3004
+sub-30051	dyad-3005
+sub-30052	dyad-3005
+sub-30061	dyad-3006
+sub-30062	dyad-3006
+sub-30071	dyad-3007
+sub-30072	dyad-3007
+sub-30081	dyad-3008
+sub-30082	dyad-3008
+sub-30091	dyad-3009
+sub-30092	dyad-3009
+sub-30101	dyad-3010
+sub-30102	dyad-3010
+sub-30111	dyad-3011
+sub-30112	dyad-3011
+sub-30121	dyad-3012
+sub-30122	dyad-3012
+sub-30131	dyad-3013
+sub-30132	dyad-3013
+sub-30141	dyad-3014
+sub-30142	dyad-3014
+sub-30151	dyad-3015
+sub-30152	dyad-3015
+sub-30161	dyad-3016
+sub-30162	dyad-3016
+sub-30171	dyad-3017
+sub-30172	dyad-3017
+sub-30181	dyad-3018
+sub-30182	dyad-3018
+sub-30191	dyad-3019
+sub-30192	dyad-3019
+sub-30201	dyad-3020
+sub-30202	dyad-3020
+sub-30211	dyad-3021
+sub-30212	dyad-3021
+sub-30221	dyad-3022
+sub-30222	dyad-3022
+sub-30231	dyad-3023
+sub-30232	dyad-3023
+sub-30241	dyad-3024
+sub-30242	dyad-3024
+sub-30251	dyad-3025
+sub-30252	dyad-3025
+sub-30261	dyad-3026
+sub-30262	dyad-3026
