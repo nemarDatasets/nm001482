@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An fNIRS hyperscanning dataset on the modulation of synchrony by social relationship during social touch",
-  "description": "This dataset contains fNIRS hyperscanning recordings from 94 participants in dyads (282 SNIRF runs, about 103 hours) during social touch. It was collected to study how social relationship modulates interpersonal neural synchrony. Sessions include no-touch, hand-holding, and resting-state runs. The data are converted to BIDS-NIRS from the original OSF release.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 94 participants (47 dyads; 282 SNIRF runs, about 103 hours) collected to study how social relationship modulates interpersonal neural synchrony during social touch. Runs include no-touch, hand-holding, and resting-state conditions, with participants paired via dyad identifiers. The data are converted to BIDS-NIRS (SNIRF format) from the public OSF release.",
+  "methods_description": "Simultaneous fNIRS recordings were acquired from pairs of participants. Each dyad completed no-touch, hand-holding, and final resting-state runs, with events marked in events.tsv. Dyad membership is encoded in participants.tsv via dyad_id. Data are stored in SNIRF 1.1 format within BIDS 1.10.0.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -38,9 +39,9 @@
       "term": "social relationship"
     },
     {
-      "term": "Touch Perception",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -67,9 +68,8 @@
   ],
   "funding_references": [
     {
-      "funder_name": "Ministry of Education of China",
-      "award_number": "22YJCZH021",
-      "award_title": "Humanities and Social Science Research Youth Project"
+      "funder_name": "Ministry of Education of China, Humanities and Social Science Research Youth Project",
+      "award_number": "22YJCZH021"
     }
   ],
   "resource_type_general": "Dataset",
@@ -88,6 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Simultaneous fNIRS recordings were acquired from pairs of participants. Each dyad completed no-touch, hand-holding, and final resting-state runs, with events marked in events.tsv. Dyad membership is encoded in participants.tsv via dyad_id. Data are stored in SNIRF 1.1 format within BIDS 1.10.0.",
-  "source_hash": "06864d2b78254e494394dcbe4539a7990e242e908a18ec43ed91d7cbbf08ddb9"
+  "source_hash": "c6595d71e781f7d5b91bf1662d9621b69c0eae712c92487001da2240f23f627a"
 }
