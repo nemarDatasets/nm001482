@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Added recording guide to README and documented dyad_id in participants.json.
+
 1.0.1 2026-12-18
   - Regenerate 4-file derivatives/neuralreport/ bundle in regular Git.
 

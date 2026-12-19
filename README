@@ -18,3 +18,7 @@ BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: raw`, SNIRF 1.1) conversion of the `94`-
 ## Dyad Pairing
 
 Each participant label `sub-XXXX1` and `sub-XXXX2` corresponds to the two participants in numbered fNIRS source folder `XXXX` (encoded in `participants.tsv` column `dyad_id` as `dyad-XXXX`).
+
+## Recording Guide
+
+Per the source paper (https://doi.org/10.1038/s41597-025-06233-9), simultaneous dyad recordings are paired via `dyad_id` in `participants.tsv`/`participants.json`, with no-touch, hand-holding, and final resting-state runs distinguished by the BIDS `task-*` and `run-*` labels and `events.tsv` markers.
